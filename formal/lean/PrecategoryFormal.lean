@@ -57,3 +57,4 @@ import PrecategoryFormal.A118NegativeExponentConstants
 import PrecategoryFormal.A118NegativeExponentTaylor
 import PrecategoryFormal.A118CollisionBracketWeights
 import PrecategoryFormal.A118RationalJetCertificate
+import PrecategoryFormal.A115FinitePowerGeometricBound

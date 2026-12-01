@@ -3,6 +3,16 @@
 **Date:** 2026-11-10. **Scope:** reduced C2(k) adjacent comparison; not unrestricted F2/F3 optimality.
 **Evidence:** analytically derived estimates with the exact rational comparisons in [a115_finite_power_geometric_bound_gates_20261110.py](../../audits/a115_finite_power_geometric_bound_gates_20261110.py). The required polynomial identities are kernel-proved in Lean; **this aggregate inequality is not yet itself a Lean theorem**.
 
+The [Lean bounds module](../../formal/lean/PrecategoryFormal/A115FinitePowerGeometricBound.lean)
+now proves the three normalized estimates from their explicit input bounds:
+`200 H^2 R` for the full-length correction, `47 H^2 R` for the two
+auxiliary corrections together, and `481 H^2 R` for replacing the central
+responses. It also proves the finite-power comparisons for
+`2h <= M <= 2h+1` and checks the sum `728 H^2 R`.
+The remaining source-level task is to derive the input bounds for the
+actual central responses and contact ratios in Lean and instantiate the
+normalized estimates at `R = (99/100)^M`.
+
 ## Proposition and domain
 
 Let beta=1/8, delta=1/1875, 129/1000<=s<=133/1000, 8<=alpha<=45, M>=1000, sigma=0 or 1/2 according to the parity of M, 4<=r<=19, h=floor(M/2), k=h-r+1, tau=s(1+2alpha/M), u=tau^h, x=1/M and q=k/M. Let U,V be the *exact* A115 central response coefficients and U0,V0 the previously defined approximations retaining (s/tau)^h. Set H=8^18 and rho=99/100.
