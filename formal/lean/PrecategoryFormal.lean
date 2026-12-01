@@ -59,3 +59,4 @@ import PrecategoryFormal.A118CollisionBracketWeights
 import PrecategoryFormal.A118RationalJetCertificate
 import PrecategoryFormal.A115FinitePowerGeometricBound
 import PrecategoryFormal.A115CentralResponseBounds
+import PrecategoryFormal.A118FiniteCofactorRemainder

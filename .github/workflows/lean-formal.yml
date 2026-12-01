@@ -130,6 +130,7 @@ jobs:
           - PrecategoryFormal.A118RationalJetCertificate
           - PrecategoryFormal.A115FinitePowerGeometricBound
           - PrecategoryFormal.A115CentralResponseBounds
+          - PrecategoryFormal.A118FiniteCofactorRemainder
     steps:
       - name: Checkout
         uses: actions/checkout@v6
