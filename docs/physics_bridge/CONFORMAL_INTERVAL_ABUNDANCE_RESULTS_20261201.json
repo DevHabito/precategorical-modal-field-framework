@@ -1,0 +1,42 @@
+{
+  "config": {
+    "endpoints": 128,
+    "measurement": 256,
+    "probe": 512,
+    "size": 8,
+    "beta": 1,
+    "parents": 1024,
+    "sampleSeed": 71928059,
+    "splitSeed": 92581743,
+    "bootstrapSeed": 46531883,
+    "bootstrapReplicates": 10000
+  },
+  "samplerCheck": {
+    "beta": 1,
+    "empiricalTimeMean": 0.2719612111974321,
+    "quadratureTimeMean": 0.2721007759903311,
+    "empiricalRadialMoment": 0.6011934147610627,
+    "theoreticalRadialMoment": 0.6
+  },
+  "flat": {
+    "all": 9.857421875,
+    "eligible": 6.001953125,
+    "low": 3.8837890625,
+    "high": 2.1181640625,
+    "selectedShare": 0.608876560332871,
+    "parentsWithEligible": 1009
+  },
+  "curved": {
+    "all": 11.87890625,
+    "eligible": 7.2294921875,
+    "low": 4.666015625,
+    "high": 2.5634765625,
+    "selectedShare": 0.6085991450180862,
+    "parentsWithEligible": 1021
+  },
+  "relative": 0.2045232671656363,
+  "descriptive95": [
+    0.15023026838176912,
+    0.2622762358351125
+  ]
+}
