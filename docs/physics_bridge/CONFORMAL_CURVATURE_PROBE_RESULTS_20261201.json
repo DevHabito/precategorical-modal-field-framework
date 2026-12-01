@@ -1,0 +1,73 @@
+{
+  "config": {
+    "endpoints": 128,
+    "measurement": 256,
+    "probe": 512,
+    "parents": 2048,
+    "targetSizes": [
+      8
+    ],
+    "seed": 56337733,
+    "splitSeed": 84037621,
+    "bootstrapSeed": 66733169,
+    "replicates": 10000,
+    "beta": 1
+  },
+  "samplerCheck": {
+    "beta": 1,
+    "empiricalTimeMean": 0.2719612111974321,
+    "quadratureTimeMean": 0.2721007759903311,
+    "empiricalRadialMoment": 0.6011934147610627,
+    "theoreticalRadialMoment": 0.6
+  },
+  "results": [
+    {
+      "size": 8,
+      "control": [
+        {
+          "n": 8049,
+          "pairs": 22933,
+          "parents": 1903,
+          "fraction": 0.10175620751468682
+        },
+        {
+          "n": 4356,
+          "pairs": 11970,
+          "parents": 1604,
+          "fraction": 0.0981404958677686
+        }
+      ],
+      "candidate": [
+        {
+          "n": 9780,
+          "pairs": 28155,
+          "parents": 1947,
+          "fraction": 0.10281551270815074
+        },
+        {
+          "n": 5539,
+          "pairs": 15927,
+          "parents": 1752,
+          "fraction": 0.1026938849199185
+        }
+      ],
+      "controlContrast": -0.003615711646918221,
+      "candidateContrast": -0.00012162778823224252,
+      "differenceOfContrasts": 0.0034940838586859785,
+      "descriptive95": [
+        [
+          -0.007167085602761941,
+          0.00006865797075357449
+        ],
+        [
+          -0.0033539512487943124,
+          0.002963186230304199
+        ],
+        [
+          -0.0014020847185154811,
+          0.008230227516416486
+        ]
+      ]
+    }
+  ]
+}
