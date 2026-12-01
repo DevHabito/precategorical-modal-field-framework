@@ -38,7 +38,7 @@ function permutation(n, random) {
   return values;
 }
 
-function generatedOrder(n, model, p, random) {
+function generatedOrder(n, model, p, random, directBonds = null) {
   const ranks = model === "rankings" ? Array.from({length: 3}, () => permutation(n, random)) : [];
   const order = matrix(n);
   for (let i = n - 2; i >= 0; i--) {
@@ -46,7 +46,9 @@ function generatedOrder(n, model, p, random) {
       // Draw even when a link is incompatible or implied, so calibration
       // reuses the same uniforms at all probabilities.
       const retained = random() < p;
-      if (order[i][j] || !retained || !ranks.every(rank => rank[i] < rank[j])) continue;
+      if (!retained || !ranks.every(rank => rank[i] < rank[j])) continue;
+      if (directBonds) directBonds[i][j] = 1;
+      if (order[i][j]) continue;
       order[i][j] = 1;
       for (let k = j + 1; k < n; k++) order[i][k] |= order[j][k];
     }
@@ -217,4 +219,9 @@ function run() {
   });
 }
 
-console.log(JSON.stringify({config, results: run()}, null, 2));
+if (require.main === module) console.log(JSON.stringify({config, results: run()}, null, 2));
+
+module.exports = {
+  randomStream, pairs, triples, mean, matrix, permutation,
+  generatedOrder, minkowskiOrder, motifCounts, inspectIntervals,
+};
