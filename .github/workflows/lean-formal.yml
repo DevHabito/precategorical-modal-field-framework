@@ -124,6 +124,7 @@ jobs:
           - PrecategoryFormal.A118LogExpElementary
           - PrecategoryFormal.A118LogTaylorRemainder
           - PrecategoryFormal.A118CollisionExponentBridge
+          - PrecategoryFormal.A118NegativeExponentConstants
     steps:
       - name: Checkout
         uses: actions/checkout@v6
