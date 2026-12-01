@@ -1,0 +1,137 @@
+{
+  "config": {
+    "n": 512,
+    "parents": 64,
+    "sizes": [
+      8,
+      16,
+      32
+    ],
+    "trials": 200000,
+    "widthMultipliers": [
+      0.5,
+      2,
+      8
+    ],
+    "conditionalSeed": 916701,
+    "parentSeed": 946335
+  },
+  "a": 0.055276902998526944,
+  "narrowPairs": 0.0015432098765432107,
+  "narrowTriples": 9.144947416552356e-8,
+  "conditioned": [
+    {
+      "scale": 0.5,
+      "k": 2,
+      "predicted": 0.16666666666666669,
+      "observed": 0.16666,
+      "success": 33332,
+      "standardError": 0.0008333333333333334
+    },
+    {
+      "scale": 0.5,
+      "k": 3,
+      "predicted": 0.011111111111111112,
+      "observed": 0.010795,
+      "success": 2159,
+      "standardError": 0.00023438914566365542
+    },
+    {
+      "scale": 2,
+      "k": 2,
+      "predicted": 0.2592592592592593,
+      "observed": 0.258985,
+      "success": 51797,
+      "standardError": 0.0009799078929868855
+    },
+    {
+      "scale": 2,
+      "k": 3,
+      "predicted": 0.025102880658436216,
+      "observed": 0.024835,
+      "success": 4967,
+      "standardError": 0.0003498051317597022
+    },
+    {
+      "scale": 8,
+      "k": 2,
+      "predicted": 0.43703703703703706,
+      "observed": 0.43596,
+      "success": 87192,
+      "standardError": 0.0011091340435108025
+    },
+    {
+      "scale": 8,
+      "k": 3,
+      "predicted": 0.11041975308641984,
+      "observed": 0.11058,
+      "success": 22116,
+      "standardError": 0.0007008110701706771
+    }
+  ],
+  "parents": [
+    {
+      "size": 8,
+      "count": {
+        "actual": 205.875,
+        "predicted": 206.75292651532007,
+        "meanResidualTotal": -0.8779265153200448,
+        "standardErrorTotal": 1.8078559836930366
+      },
+      "pairs": {
+        "actual": 0.05717646803712379,
+        "predicted": 0.057282878276954066,
+        "meanResidualTotal": -0.021907208125054978,
+        "standardErrorTotal": 0.22010700878594652
+      },
+      "triples": {
+        "actual": 0.00047028146413392315,
+        "predicted": 0.0004531716916250321,
+        "meanResidualTotal": 0.0035224744152679306,
+        "standardErrorTotal": 0.010131124794356862
+      }
+    },
+    {
+      "size": 16,
+      "count": {
+        "actual": 72.25,
+        "predicted": 71.2444950564379,
+        "meanResidualTotal": 1.0055049435621055,
+        "standardErrorTotal": 0.9316150762253403
+      },
+      "pairs": {
+        "actual": 0.0684382208765859,
+        "predicted": 0.0675835126136811,
+        "meanResidualTotal": 0.06175267199487329,
+        "standardErrorTotal": 0.07737812410943642
+      },
+      "triples": {
+        "actual": 0.0007291151754819575,
+        "predicted": 0.0007192338330623554,
+        "meanResidualTotal": 0.0007139269898162528,
+        "standardErrorTotal": 0.0031994745516063894
+      }
+    },
+    {
+      "size": 32,
+      "count": {
+        "actual": 18.609375,
+        "predicted": 18.104852463517595,
+        "meanResidualTotal": 0.5045225364824083,
+        "standardErrorTotal": 0.6120134766254008
+      },
+      "pairs": {
+        "actual": 0.07646901492375612,
+        "predicted": 0.07673056098357889,
+        "meanResidualTotal": -0.0048672087070141,
+        "standardErrorTotal": 0.024610546077134542
+      },
+      "triples": {
+        "actual": 0.0010585100620243222,
+        "predicted": 0.0010462234326677965,
+        "meanResidualTotal": 0.00022864649318158573,
+        "standardErrorTotal": 0.0011996294263031874
+      }
+    }
+  ]
+}
