@@ -1,7 +1,10 @@
 # Uniform geometric suppression from the *full* A115 cofactor to the dominant collision core
 
 **Date:** 2026-11-10. **Scope:** reduced C2(k) adjacent comparison; not unrestricted F2/F3 optimality.
-**Evidence:** analytically derived estimates with the exact rational comparisons in [a115_finite_power_geometric_bound_gates_20261110.py](../../audits/a115_finite_power_geometric_bound_gates_20261110.py). The required polynomial identities are kernel-proved in Lean; **this aggregate inequality is not yet itself a Lean theorem**.
+**Evidence:** the aggregate geometric comparison is now proved in Lean for the
+full finite polynomial cofactor under explicit scale and index bounds. The
+original analytic derivation below retains its independent rational checks in
+[a115_finite_power_geometric_bound_gates_20261110.py](../../audits/a115_finite_power_geometric_bound_gates_20261110.py).
 
 The [Lean bounds module](../../formal/lean/PrecategoryFormal/A115FinitePowerGeometricBound.lean)
 now proves the three normalized estimates from their explicit input bounds:
@@ -9,9 +12,15 @@ now proves the three normalized estimates from their explicit input bounds:
 auxiliary corrections together, and `481 H^2 R` for replacing the central
 responses. It also proves the finite-power comparisons for
 `2h <= M <= 2h+1` and checks the sum `728 H^2 R`.
-The remaining source-level task is to derive the input bounds for the
-actual central responses and contact ratios in Lean and instantiate the
-normalized estimates at `R = (99/100)^M`.
+The [central response module](../../formal/lean/PrecategoryFormal/A115CentralResponseBounds.lean)
+derives the contact-ratio and central-response hypotheses from the original
+formulas. In particular it proves `|U-U₀| <= 16 R` and `|V-V₀| <= 15 R`
+using the sign of the denominator correction. The theorem
+`source_geometric_bound` then proves the `728 H^2 R` bound with
+`R = (99/100)^M` for the full normalized cofactor and the core with
+`U₀,V₀`. The remaining formal task is to identify that core with the
+collision-power expression at the integer source indices and combine the
+geometric bound with the cubic Taylor estimate.
 
 ## Proposition and domain
 
