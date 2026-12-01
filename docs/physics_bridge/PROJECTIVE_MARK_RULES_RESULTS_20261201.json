@@ -1,0 +1,199 @@
+{
+  "config": {
+    "sizes": [
+      256,
+      512
+    ],
+    "interiors": [
+      8,
+      16,
+      32
+    ],
+    "parents": 64,
+    "seed": 5187193
+  },
+  "fixedGap": 0.027507527533926934,
+  "uniformMax": 0.055276902998526944,
+  "results": [
+    {
+      "n": 256,
+      "model": "minkowski",
+      "pairFraction": 0.10201200597426471,
+      "tripleFraction": 0.0030453461527327474,
+      "meanHeight": 6.6875,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 40.96875,
+          "pairFraction": 0.09966391246859534,
+          "tripleFraction": 0.0028602991207080184
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 12.4375,
+          "pairFraction": 0.10025309360545429,
+          "tripleFraction": 0.002823840002907356
+        },
+        {
+          "size": 32,
+          "eligible": 57,
+          "meanCount": 2.40625,
+          "pairFraction": 0.09634696620583719,
+          "tripleFraction": 0.0023858832228420513
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "model": "fixedGap",
+      "pairFraction": 0.09787884880514709,
+      "tripleFraction": 0.0022539245690279064,
+      "meanHeight": 5.828125,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 35.25,
+          "pairFraction": 0.06348771909718459,
+          "tripleFraction": 0.0005508167591162141
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 8.3125,
+          "pairFraction": 0.07796246624256732,
+          "tripleFraction": 0.001084460688686168
+        },
+        {
+          "size": 32,
+          "eligible": 44,
+          "meanCount": 1.359375,
+          "pairFraction": 0.0778477822580645,
+          "tripleFraction": 0.0010806146138807428
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "model": "uniformLength",
+      "pairFraction": 0.0972498276654412,
+      "tripleFraction": 0.0022272036659767252,
+      "meanHeight": 5.78125,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 34.28125,
+          "pairFraction": 0.06339698511656204,
+          "tripleFraction": 0.0007595384585664874
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 8.796875,
+          "pairFraction": 0.0740380821435509,
+          "tripleFraction": 0.0009384074119704699
+        },
+        {
+          "size": 32,
+          "eligible": 45,
+          "meanCount": 1.28125,
+          "pairFraction": 0.07275238948626042,
+          "tripleFraction": 0.0009184587813620069
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "model": "minkowski",
+      "pairFraction": 0.09991753684564576,
+      "tripleFraction": 0.0028412606480948547,
+      "meanHeight": 8.078125,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 220.625,
+          "pairFraction": 0.09895405263010029,
+          "tripleFraction": 0.002536662076186012
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 79.21875,
+          "pairFraction": 0.0986602495707883,
+          "tripleFraction": 0.00271186910518499
+        },
+        {
+          "size": 32,
+          "eligible": 64,
+          "meanCount": 21.453125,
+          "pairFraction": 0.10078656350734656,
+          "tripleFraction": 0.0028928645140946802
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "model": "fixedGap",
+      "pairFraction": 0.09988480957986791,
+      "tripleFraction": 0.0023469039866053443,
+      "meanHeight": 6.875,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 205.34375,
+          "pairFraction": 0.0536437813386953,
+          "tripleFraction": 0.0003007382117344235
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 71.28125,
+          "pairFraction": 0.06787982054923011,
+          "tripleFraction": 0.0006160242852298631
+        },
+        {
+          "size": 32,
+          "eligible": 64,
+          "meanCount": 18.015625,
+          "pairFraction": 0.07713283672314966,
+          "tripleFraction": 0.0010373955066264665
+        }
+      ]
+    },
+    {
+      "n": 512,
+      "model": "uniformLength",
+      "pairFraction": 0.09959766962756846,
+      "tripleFraction": 0.0023478265048527966,
+      "meanHeight": 7.046875,
+      "bins": [
+        {
+          "size": 8,
+          "eligible": 64,
+          "meanCount": 201.765625,
+          "pairFraction": 0.0588262587735853,
+          "tripleFraction": 0.0003987558171500216
+        },
+        {
+          "size": 16,
+          "eligible": 64,
+          "meanCount": 70.203125,
+          "pairFraction": 0.06842355053120418,
+          "tripleFraction": 0.0007724966854802742
+        },
+        {
+          "size": 32,
+          "eligible": 64,
+          "meanCount": 17.5,
+          "pairFraction": 0.07727666420727455,
+          "tripleFraction": 0.0010674764075545953
+        }
+      ]
+    }
+  ]
+}
