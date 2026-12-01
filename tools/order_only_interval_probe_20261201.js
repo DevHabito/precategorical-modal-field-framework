@@ -3,10 +3,15 @@
 const {randomStream, matrix, pairs, permutation, motifCounts, minkowskiOrder} =
   require("./matched_density_intervals_20261201.js");
 const {uniformMax: a} = require("../docs/physics_bridge/PROJECTIVE_MARK_RULES_RESULTS_20261201.json");
+const curved = process.argv.includes("--curved");
+const beta = 1;
+const conformal = curved ? require("./conformal_diamond_control_20261201.js") : null;
 const config = Object.freeze({endpoints:128, measurement:256, probe:512, parents:128,
   targetSizes:[8,16], seed:6094101, splitSeed:7569801, bootstrapSeed:3998151, replicates:4000,
   ...(process.argv.includes("--replicate") ? {parents:2048, targetSizes:[8],
-    seed:15177001, splitSeed:23459003, bootstrapSeed:33410201, replicates:10000} : {})});
+    seed:15177001, splitSeed:23459003, bootstrapSeed:33410201, replicates:10000} : {}),
+  ...(curved ? {parents:2048, targetSizes:[8], seed:56337733, splitSeed:84037621,
+    bootstrapSeed:66733169, replicates:10000, beta} : {})});
 
 function markOrder(n, random) {
   const events = Array.from({length:n}, () => Array.from({length:4}, () => {
@@ -99,7 +104,8 @@ function bounds(values) {
 
 check();
 const control = simulate(minkowskiOrder,0);
-const candidate = simulate(markOrder,1);
+const samplerCheck = curved ? conformal.checkSampler(beta) : null;
+const candidate = simulate(curved ? (n,random) => conformal.conformalOrder(n,random,beta) : markOrder,1);
 const results = config.targetSizes.map(size => {
   const controlSummary = summarize(control,size);
   const candidateSummary = summarize(candidate,size);
@@ -114,4 +120,4 @@ const results = config.targetSizes.map(size => {
     differenceOfContrasts:contrast(candidateSummary)-contrast(controlSummary),
     descriptive95:[0,1,2].map(i => bounds(samples.map(s => s[i])))};
 });
-console.log(JSON.stringify({config, a, results},null,2));
+console.log(JSON.stringify(curved ? {config,samplerCheck,results} : {config,a,results},null,2));
