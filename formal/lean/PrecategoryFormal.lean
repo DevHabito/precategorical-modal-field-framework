@@ -54,3 +54,4 @@ import PrecategoryFormal.A118LogExpElementary
 import PrecategoryFormal.A118LogTaylorRemainder
 import PrecategoryFormal.A118CollisionExponentBridge
 import PrecategoryFormal.A118NegativeExponentConstants
+import PrecategoryFormal.A118NegativeExponentTaylor

@@ -79,5 +79,13 @@ reduced cofactor on the domain of the previous analytic proof:
 The bound retains the geometric term explicitly. It uses the hypotheses,
 coefficient identification, and geometric estimate in the
 [source remainder proof](A115_A118_EXPLICIT_UNIFORM_CUBIC_REMAINDER_20261110.md).
-The real-variable mean-value and Taylor steps and the composed estimate
-await Lean replay.
+The real-variable estimates are formalized in
+[A118NegativeExponentTaylor.lean](../../formal/lean/PrecategoryFormal/A118NegativeExponentTaylor.lean).
+The theorem `collision_power_remainder` proves the bound for every real
+input in the stated domain. The theorem `weighted_collision_errors`
+proves that the two power errors contribute at cubic order when multiplied
+by the outer factor `x`, given bounds on their weights.
+
+The final source-cofactor estimate still needs a Lean proof that supplies
+the source weights, the rational jet bound, and the finite-power geometric
+envelope together.

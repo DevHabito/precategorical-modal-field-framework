@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Tactic
 
 set_option autoImplicit false
 set_option warningAsError true
