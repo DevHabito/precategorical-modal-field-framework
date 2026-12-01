@@ -86,6 +86,18 @@ input in the stated domain. The theorem `weighted_collision_errors`
 proves that the two power errors contribute at cubic order when multiplied
 by the outer factor `x`, given bounds on their weights.
 
-The final source-cofactor estimate still needs a Lean proof that supplies
-the source weights, the rational jet bound, and the finite-power geometric
-envelope together.
+The [bracket weights module](../../formal/lean/PrecategoryFormal/A118CollisionBracketWeights.lean)
+identifies the two weights by subtracting the actual `collisionBracket`
+expressions. On the frozen parameter window it bounds their absolute values
+by `7H` and `51`. It also proves `0 <= (1/s)^(r-1) <= H` for the allowed
+contact indices. The theorem `bracket_power_replacement` combines these
+bounds with the real collision-power estimates, for both offsets
+`sigma` and `sigma + r - 1`, giving a uniform bound of
+`(140921/20)(7H + 51)x^3` on this part of the reduced cofactor error.
+The module compiled and passed the separate `leanchecker` locally.
+These new bounds reduce the constant for the power replacement by more
+than a factor of six relative to the earlier `46H + 768` weight sum.
+
+The final source-cofactor estimate still needs Lean proofs of the
+uniform rational jet error and the finite-power geometric envelope,
+followed by their combination with the power replacement theorem.

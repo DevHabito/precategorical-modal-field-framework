@@ -1,4 +1,4 @@
-import Mathlib
+import Mathlib.Tactic
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -9,7 +9,7 @@ namespace PrecategoryFormal.A115CollisionCoreFactor
 
 /--
 The exact normalized K-independent A115 core, with fk=W/T supplied
-aSource its own contact-ratio variable; no Taylor approximation is used.
+as its own contact-ratio variable; no Taylor approximation is used.
 -/
 noncomputable def collisionCore
     (x q s τ W fk U V : ℝ) : ℝ :=
