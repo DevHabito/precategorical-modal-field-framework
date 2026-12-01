@@ -122,7 +122,7 @@ theorem kWeight_bound (x s α aTarget b : ℝ)
   have h := mul_le_mul hpref hg (abs_nonneg _) (by norm_num : (0:ℝ) ≤ 8)
   linarith
 
-private theorem contact_scale_bound (s : ℝ) (r : ℕ)
+theorem contact_scale_bound (s : ℝ) (r : ℕ)
     (hs : 129/1000 ≤ s) (hsmax : s ≤ 133/1000) (hr : r ≤ 19) :
     0 ≤ (1/s)^(r-1) ∧ (1/s)^(r-1) ≤ (8:ℝ)^18 := by
   have hspos : 0 < s := by linarith

@@ -127,6 +127,7 @@ jobs:
           - PrecategoryFormal.A118NegativeExponentConstants
           - PrecategoryFormal.A118NegativeExponentTaylor
           - PrecategoryFormal.A118CollisionBracketWeights
+          - PrecategoryFormal.A118RationalJetCertificate
     steps:
       - name: Checkout
         uses: actions/checkout@v6

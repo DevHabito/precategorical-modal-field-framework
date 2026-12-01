@@ -98,6 +98,15 @@ The module compiled and passed the separate `leanchecker` locally.
 These new bounds reduce the constant for the power replacement by more
 than a factor of six relative to the earlier `46H + 768` weight sum.
 
-The final source-cofactor estimate still needs Lean proofs of the
-uniform rational jet error and the finite-power geometric envelope,
-followed by their combination with the power replacement theorem.
+The [rational jet certificate](../../formal/lean/PrecategoryFormal/A118RationalJetCertificate.lean)
+checks the 53 even and 95 odd monomials against the source expression
+after clearing the positive denominator `tau^2` and factoring out `x^2`.
+It proves the absolute monomial bound for real inputs and checks both
+constant sums by exact arithmetic. The theorem `reduced_cofactor_error`
+combines the resulting `10^10 x^2` bracket bound with the power
+replacement theorem and identifies the coefficient with `xiPublished`.
+The reduced core has cubic remainder bounded by
+`[(140921/20)(7H + 51) + 10^10] x^3`.
+
+The original finite cofactor still needs the Lean proof of the geometric
+envelope that compares it with this reduced core.

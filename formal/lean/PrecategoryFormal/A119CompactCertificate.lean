@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.Tactic
+import Mathlib.Order.Interval.Finset.Nat
 
 set_option autoImplicit false
 set_option warningAsError true
