@@ -4,7 +4,9 @@ const {randomStream, matrix, pairs, permutation, motifCounts, minkowskiOrder} =
   require("./matched_density_intervals_20261201.js");
 const {uniformMax: a} = require("../docs/physics_bridge/PROJECTIVE_MARK_RULES_RESULTS_20261201.json");
 const config = Object.freeze({endpoints:128, measurement:256, probe:512, parents:128,
-  targetSizes:[8,16], seed:6094101, splitSeed:7569801, bootstrapSeed:3998151, replicates:4000});
+  targetSizes:[8,16], seed:6094101, splitSeed:7569801, bootstrapSeed:3998151, replicates:4000,
+  ...(process.argv.includes("--replicate") ? {parents:2048, targetSizes:[8],
+    seed:15177001, splitSeed:23459003, bootstrapSeed:33410201, replicates:10000} : {})});
 
 function markOrder(n, random) {
   const events = Array.from({length:n}, () => Array.from({length:4}, () => {
