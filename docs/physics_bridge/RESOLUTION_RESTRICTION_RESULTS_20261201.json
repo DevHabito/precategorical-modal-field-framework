@@ -1,0 +1,342 @@
+{
+  "config": {
+    "parentSize": 512,
+    "retainedSizes": [
+      128,
+      256
+    ],
+    "intervals": [
+      8,
+      16,
+      32
+    ],
+    "parents": 64,
+    "bootstrapReplicates": 2000,
+    "parentSeed": 6612397,
+    "selectionSeed": 5728301,
+    "freshSeed": 4084183,
+    "bootstrapSeed": 9976531
+  },
+  "results": [
+    {
+      "model": "minkowski",
+      "n": 128,
+      "p": null,
+      "inherited": {
+        "pairFraction": 0.09393454724409447,
+        "tripleFraction": 0.002423693010053431,
+        "meanIntervalCounts": [
+          4.546875,
+          0.515625,
+          0.0625
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.09393454724409447,
+        "tripleFraction": 0.002423693010053431,
+        "meanIntervalCounts": [
+          4.546875,
+          0.515625,
+          0.0625
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.09955747108759845,
+        "tripleFraction": 0.0027505869627624676,
+        "meanIntervalCounts": [
+          5.359375,
+          0.921875,
+          0.140625
+        ]
+      },
+      "totalInherited": 48864,
+      "totalLost": 0,
+      "pooledLostFraction": 0,
+      "pairFractionGap": 0,
+      "pairFractionGapDescriptive95": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "minkowski",
+      "n": 256,
+      "p": null,
+      "inherited": {
+        "pairFraction": 0.10134851792279415,
+        "tripleFraction": 0.0029113515100306865,
+        "meanIntervalCounts": [
+          38.796875,
+          11.359375,
+          2.03125
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.10134851792279415,
+        "tripleFraction": 0.0029113515100306865,
+        "meanIntervalCounts": [
+          38.796875,
+          11.359375,
+          2.03125
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.09875871246936276,
+        "tripleFraction": 0.002703385311124942,
+        "meanIntervalCounts": [
+          39.9375,
+          10.609375,
+          1.890625
+        ]
+      },
+      "totalInherited": 211713,
+      "totalLost": 0,
+      "pooledLostFraction": 0,
+      "pairFractionGap": 0,
+      "pairFractionGapDescriptive95": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "fullRankings",
+      "n": 128,
+      "p": 1,
+      "inherited": {
+        "pairFraction": 0.12230291892224407,
+        "tripleFraction": 0.004285002094464754,
+        "meanIntervalCounts": [
+          9.265625,
+          1.453125,
+          0.125
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.12230291892224407,
+        "tripleFraction": 0.004285002094464754,
+        "meanIntervalCounts": [
+          9.265625,
+          1.453125,
+          0.125
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.1270626999261811,
+        "tripleFraction": 0.004871827544994376,
+        "meanIntervalCounts": [
+          9.28125,
+          1.515625,
+          0.203125
+        ]
+      },
+      "totalInherited": 63621,
+      "totalLost": 0,
+      "pooledLostFraction": 0,
+      "pairFractionGap": 0,
+      "pairFractionGapDescriptive95": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "fullRankings",
+      "n": 256,
+      "p": 1,
+      "inherited": {
+        "pairFraction": 0.12406843596813723,
+        "tripleFraction": 0.004550514380210745,
+        "meanIntervalCounts": [
+          65.515625,
+          18.203125,
+          2.84375
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.12406843596813723,
+        "tripleFraction": 0.004550514380210745,
+        "meanIntervalCounts": [
+          65.515625,
+          18.203125,
+          2.84375
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.12425896139705883,
+        "tripleFraction": 0.004529651042872856,
+        "meanIntervalCounts": [
+          64.671875,
+          18.46875,
+          3.09375
+        ]
+      },
+      "totalInherited": 259174,
+      "totalLost": 0,
+      "pooledLostFraction": 0,
+      "pairFractionGap": 0,
+      "pairFractionGapDescriptive95": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "percolation",
+      "n": 128,
+      "p": 0.010845184326171875,
+      "inherited": {
+        "pairFraction": 0.1056629090797244,
+        "tripleFraction": 0.002789354699803149,
+        "meanIntervalCounts": [
+          2.4375,
+          0.03125,
+          0
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.018070250984251964,
+        "tripleFraction": 0.00024835152441882267,
+        "meanIntervalCounts": [
+          0.015625,
+          0,
+          0
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.0180183470718504,
+        "tripleFraction": 0.00024111976237345335,
+        "meanIntervalCounts": [
+          0,
+          0,
+          0
+        ]
+      },
+      "totalInherited": 54965,
+      "totalLost": 45565,
+      "pooledLostFraction": 0.8289820795051396,
+      "pairFractionGap": 0.08759265809547245,
+      "pairFractionGapDescriptive95": [
+        0.08385173166830708,
+        0.09160656065452757
+      ]
+    },
+    {
+      "model": "percolation",
+      "n": 256,
+      "p": 0.010845184326171875,
+      "inherited": {
+        "pairFraction": 0.10228726256127453,
+        "tripleFraction": 0.0026230925594893473,
+        "meanIntervalCounts": [
+          38.296875,
+          2.90625,
+          0.109375
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.03134334788602941,
+        "tripleFraction": 0.000506147956229736,
+        "meanIntervalCounts": [
+          1.609375,
+          0,
+          0
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.03193790211397059,
+        "tripleFraction": 0.000516076417033349,
+        "meanIntervalCounts": [
+          2.125,
+          0,
+          0
+        ]
+      },
+      "totalInherited": 213674,
+      "totalLost": 148199,
+      "pooledLostFraction": 0.693575259507474,
+      "pairFractionGap": 0.0709439146752451,
+      "pairFractionGapDescriptive95": [
+        0.06805252374387258,
+        0.07387264476102941
+      ]
+    },
+    {
+      "model": "rankings",
+      "n": 128,
+      "p": 0.5956001281738281,
+      "inherited": {
+        "pairFraction": 0.1009165846456693,
+        "tripleFraction": 0.002412982678922947,
+        "meanIntervalCounts": [
+          4.234375,
+          0.703125,
+          0.03125
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.08948618971456691,
+        "tripleFraction": 0.001994272810625234,
+        "meanIntervalCounts": [
+          3.34375,
+          0.296875,
+          0.03125
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.08767147514763782,
+        "tripleFraction": 0.001912663749062618,
+        "meanIntervalCounts": [
+          3.203125,
+          0.359375,
+          0.015625
+        ]
+      },
+      "totalInherited": 52496,
+      "totalLost": 5946,
+      "pooledLostFraction": 0.11326577263029564,
+      "pairFractionGap": 0.011430394931102358,
+      "pairFractionGapDescriptive95": [
+        0.010911355807086609,
+        0.011949434055118101
+      ]
+    },
+    {
+      "model": "rankings",
+      "n": 256,
+      "p": 0.5956001281738281,
+      "inherited": {
+        "pairFraction": 0.10243039598651958,
+        "tripleFraction": 0.002481996466463062,
+        "meanIntervalCounts": [
+          36.234375,
+          8.015625,
+          1.328125
+        ]
+      },
+      "reconstructed": {
+        "pairFraction": 0.09622300091911769,
+        "tripleFraction": 0.0022272658602072717,
+        "meanIntervalCounts": [
+          32.953125,
+          6.84375,
+          0.875
+        ]
+      },
+      "fresh": {
+        "pairFraction": 0.095791685814951,
+        "tripleFraction": 0.002109984503459357,
+        "meanIntervalCounts": [
+          32.734375,
+          6.671875,
+          0.734375
+        ]
+      },
+      "totalInherited": 213973,
+      "totalLost": 12967,
+      "pooledLostFraction": 0.06060110387759203,
+      "pairFractionGap": 0.006207395067401961,
+      "pairFractionGapDescriptive95": [
+        0.005983360140931373,
+        0.006440046721813724
+      ]
+    }
+  ]
+}
