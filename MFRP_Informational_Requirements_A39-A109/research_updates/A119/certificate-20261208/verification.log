@@ -1,0 +1,33 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [868/893] Built A119.Odd04
+✔ [869/893] Built A119.Even06
+✔ [870/893] Built A119.Even05
+✔ [871/893] Built A119.Even07
+✔ [872/893] Built A119.Even08
+✔ [873/893] Built A119.Even10
+✔ [874/893] Built A119.Even09
+✔ [875/893] Built A119.Even11
+✔ [876/893] Built A119.Even12
+✔ [877/893] Built A119.Odd05
+✔ [878/893] Built A119.Odd06
+✔ [879/893] Built A119.Odd09
+✔ [880/893] Built A119.Odd07
+✔ [881/893] Built A119.Odd08
+✔ [882/893] Built A119.Odd10
+✔ [884/893] Built A119.Odd11
+✔ [885/893] Built A119.Odd12
+✔ [886/893] Built A119.Odd13
+✔ [887/893] Built A119.Odd14
+✔ [888/893] Built A119.Odd15
+✔ [889/893] Built A119.Odd16
+✔ [890/893] Built A119.Odd17
+✔ [891/893] Built A119.Odd18
+Smoke build: Core, Even04, Odd19 also compiled separately.
+ℹ [892/893] Built A119
+info: ././././A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+PASS: two exact corner applications
+PASS: Lean rejected negative Bernstein coefficient
+PASS: Lean rejected different positive Bernstein coefficient

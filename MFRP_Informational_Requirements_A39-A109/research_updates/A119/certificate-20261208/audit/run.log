@@ -1,0 +1,39 @@
+even r= 4 | deg R=[1, 1] | residual <= 0.145852163830
+even r= 5 | deg R=[1, 1] | residual <= 0.125979005944
+even r= 6 | deg R=[0, 0] | residual <= 0.940149878214
+even r= 7 | deg R=[0, 0] | residual <= 0.882774469620
+even r= 8 | deg R=[0, 0] | residual <= 0.840009777984
+even r= 9 | deg R=[0, 0] | residual <= 0.806903493465
+even r=10 | deg R=[0, 0] | residual <= 0.780515206766
+even r=11 | deg R=[0, 0] | residual <= 0.758988085598
+even r=12 | deg R=[0, 0] | residual <= 0.741091885058
+odd  r= 4 | deg R=[1, 1] | residual <= 0.132812907784
+odd  r= 5 | deg R=[0, 0] | residual <= 0.970124807078
+odd  r= 6 | deg R=[0, 0] | residual <= 0.904615270112
+odd  r= 7 | deg R=[0, 0] | residual <= 0.856796225101
+odd  r= 8 | deg R=[0, 0] | residual <= 0.820340053731
+odd  r= 9 | deg R=[0, 0] | residual <= 0.791622794596
+odd  r=10 | deg R=[0, 0] | residual <= 0.768414474844
+odd  r=11 | deg R=[0, 0] | residual <= 0.749267218282
+odd  r=12 | deg R=[0, 0] | residual <= 0.733199944379
+odd  r=13 | deg R=[0, 0] | residual <= 0.719524224184
+odd  r=14 | deg R=[0, 0] | residual <= 0.707742689612
+odd  r=15 | deg R=[0, 0] | residual <= 0.697487024101
+odd  r=16 | deg R=[0, 0] | residual <= 0.688478638688
+odd  r=17 | deg R=[0, 0] | residual <= 0.680502905750
+odd  r=18 | deg R=[0, 0] | residual <= 0.673391792187
+odd  r=19 | deg R=[0, 0] | residual <= 0.667011861414
+PASS: 25 exact rectangles; 6 controls
+PASS: 25 symbolic identities and 25 independently recomputed residual bounds
+PASS: 225 exact point cross-checks against the original program
+PASS: deep-cell cutoffs match reference; 3 corrupt certificates rejected
+Maximum residual bound: 0.970124807078 (odd r=5)
+{
+  "status": "PASS",
+  "total_boxes": 6400,
+  "even_worst_lower": "7962094616280060340361057850523941099377/4460543890481278214239707910840320000000",
+  "odd_worst_lower": "3296636265099577642233577213168576496429665038806348563/2438741833785351580293579578096010608476160000000000000",
+  "even_cutoff_lb": "112070026808871649563637353403352532242819592731/53615625000000000000000000000000000000000000000000",
+  "odd_cutoff_lb": "11531809417499828244814003200343395403216479227213725023919447158702411/47500000000000000000000000000000000000000000000000000000000000000000000000"
+}
+PASS: baseline output identical byte for byte
