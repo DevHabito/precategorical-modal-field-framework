@@ -1,0 +1,234 @@
+ℹ [3124/3165] Replayed PrecategoryFormal.A118LogTaylorRemainder
+info: PrecategoryFormal/A118LogTaylorRemainder.lean:39:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [3155/3165] Replayed A119
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3165] Replayed A119.Global
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3165] Replayed PrecategoryFormal.A118A119Bridge
+info: PrecategoryFormal/A118A119Bridge.lean:149:0: 'PrecategoryFormal.A118A119Bridge.source_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:150:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_atQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:151:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:152:0: 'PrecategoryFormal.A118A119Bridge.lambda_eq_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:153:0: 'PrecategoryFormal.A118A119Bridge.critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:154:0: 'PrecategoryFormal.A118A119Bridge.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:155:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:156:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3160/3165] Built PrecategoryFormal.A115CofactorReducedCore (2.8s)
+✔ [3161/3165] Built PrecategoryFormal.A115FullPowerTail (2.4s)
+✔ [3162/3165] Built PrecategoryFormal.A115FinitePowerDecomposition (2.7s)
+✔ [3163/3165] Built PrecategoryFormal.A115FinitePowerGeometricBound (6.5s)
+✔ [3164/3165] Built PrecategoryFormal.A115CentralResponseBounds (6.8s)
+✖ [3165/3165] Building PrecategoryFormal.A118A119Finite (5.0s)
+trace: .> LEAN_PATH=<workspace>/deps/Cli/.lake/build/lib/lean:<workspace>/deps/batteries/.lake/build/lib/lean:<workspace>/deps/Qq/.lake/build/lib/lean:<workspace>/deps/aesop/.lake/build/lib/lean:<workspace>/deps/proofwidgets/.lake/build/lib/lean:<workspace>/deps/importGraph/.lake/build/lib/lean:<workspace>/deps/LeanSearchClient/.lake/build/lib/lean:<workspace>/deps/plausible/.lake/build/lib/lean:<workspace>/deps/mathlib/.lake/build/lib/lean:<workspace>/original/formal/lean/.lake/build/lib/lean <workspace>/lean-4.33.1-linux/bin/lean <workspace>/original/formal/lean/PrecategoryFormal/A118A119Finite.lean -o <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Finite.olean -i <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Finite.ilean -c <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Finite.c --setup <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Finite.setup.json --json
+error: PrecategoryFormal/A118A119Finite.lean:71:34: not a positivity goal
+error: PrecategoryFormal/A118A119Finite.lean:92:29: Type mismatch
+  h
+has type
+  k + r = h✝ + 1
+of sort `Prop` but is expected to have type
+  ℝ
+of sort `Type`
+error: PrecategoryFormal/A118A119Finite.lean:93:4: linarith failed to find a contradiction
+case h1
+odd : Bool
+M h✝ k r : ℕ
+s α : ℝ
+hM : 1000 ≤ M
+hpar : M = 2 * h✝ + if odd = true then 1 else 0
+hk : k + (r - 1) = h✝
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hr : 4 ≤ r
+hrmax : r ≤ 19
+ha0 : 8 ≤ α
+ha1 : α ≤ 45
+x : ℝ := 1 / ↑M
+τ : ℝ := s * (1 + 2 * α * x)
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : 0 < s
+hM' : 1000 ≤ ↑M
+hM0 : 0 < ↑M
+hx : 0 < x
+hx1 : x ≤ 1 / 1000
+hcoeff : 1 ≤ 1 + 2 * α * x
+hcoeff0 : 0 < 1 + 2 * α * x
+hax : 2 * α * x ≤ 90 / 1000
+hst : s ≤ τ
+hτpos : 0 < τ
+htmax : τ ≤ 3 / 20
+hpLo : 2 * h✝ ≤ M
+hpHi : M ≤ 2 * h✝ + 1
+hh : 2 ≤ h✝
+hkM : k ≤ M
+hq0 : 0 ≤ ↑k / ↑M
+hq1 : ↑k / ↑M ≤ 1
+hparR : ↑M / 2 = ↑h✝ + A119.sigma odd
+h : k + r = h✝ + 1
+hr' : ↑k + ↑r = sorry + 1
+a✝ : ↑k + ↑r - 1 < ↑h✝
+⊢ False
+failed
+error: PrecategoryFormal/A118A119Finite.lean:101:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  1 / (2 * x)
+in the target expression
+  -1 / (2 * x) + A119.sigma odd = -↑h
+
+odd : Bool
+M h k r : ℕ
+s α : ℝ
+hM : 1000 ≤ M
+hpar : M = 2 * h + if odd = true then 1 else 0
+hk : k + (r - 1) = h
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hr : 4 ≤ r
+hrmax : r ≤ 19
+ha0 : 8 ≤ α
+ha1 : α ≤ 45
+x : ℝ := ⋯
+τ : ℝ := ⋯
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : 0 < s
+hM' : 1000 ≤ ↑M
+hM0 : 0 < ↑M
+hx : 0 < x
+hx1 : x ≤ 1 / 1000
+hcoeff : 1 ≤ 1 + 2 * α * x
+hcoeff0 : 0 < 1 + 2 * α * x
+hax : 2 * α * x ≤ 90 / 1000
+hst : s ≤ τ
+hτpos : 0 < τ
+htmax : τ ≤ 3 / 20
+hpLo : 2 * h ≤ M
+hpHi : M ≤ 2 * h + 1
+hh : 2 ≤ h
+hkM : k ≤ M
+hq0 : 0 ≤ ↑k / ↑M
+hq1 : ↑k / ↑M ≤ 1
+hparR : ↑M / 2 = ↑h + A119.sigma odd
+hkR : ↑k + ↑r - 1 = ↑h
+hxInv : 1 / (2 * x) = ↑M / 2
+hq : ↑k / ↑M = 1 / 2 - (A119.sigma odd + ↑r - 1) * x
+⊢ -1 / (2 * x) + A119.sigma odd = -↑h
+error: PrecategoryFormal/A118A119Finite.lean:104:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  1 / (2 * x)
+in the target expression
+  -1 / (2 * x) + (A119.sigma odd + ↑r - 1) = -↑k
+
+odd : Bool
+M h k r : ℕ
+s α : ℝ
+hM : 1000 ≤ M
+hpar : M = 2 * h + if odd = true then 1 else 0
+hk : k + (r - 1) = h
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hr : 4 ≤ r
+hrmax : r ≤ 19
+ha0 : 8 ≤ α
+ha1 : α ≤ 45
+x : ℝ := ⋯
+τ : ℝ := ⋯
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : 0 < s
+hM' : 1000 ≤ ↑M
+hM0 : 0 < ↑M
+hx : 0 < x
+hx1 : x ≤ 1 / 1000
+hcoeff : 1 ≤ 1 + 2 * α * x
+hcoeff0 : 0 < 1 + 2 * α * x
+hax : 2 * α * x ≤ 90 / 1000
+hst : s ≤ τ
+hτpos : 0 < τ
+htmax : τ ≤ 3 / 20
+hpLo : 2 * h ≤ M
+hpHi : M ≤ 2 * h + 1
+hh : 2 ≤ h
+hkM : k ≤ M
+hq0 : 0 ≤ ↑k / ↑M
+hq1 : ↑k / ↑M ≤ 1
+hparR : ↑M / 2 = ↑h + A119.sigma odd
+hkR : ↑k + ↑r - 1 = ↑h
+hxInv : 1 / (2 * x) = ↑M / 2
+hq : ↑k / ↑M = 1 / 2 - (A119.sigma odd + ↑r - 1) * x
+hfh : (s / τ) ^ h = Real.exp ((-1 / (2 * x) + A119.sigma odd) * Real.log (1 + 2 * α * x))
+⊢ -1 / (2 * x) + (A119.sigma odd + ↑r - 1) = -↑k
+error: PrecategoryFormal/A118A119Finite.lean:124:4: No goals to be solved
+error: PrecategoryFormal/A118A119Finite.lean:125:24: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  W / T
+in the target expression
+  |fullNormalized odd M h k s τ -
+        collisionCore x (1 / 2 - (A119.sigma odd + ↑r - 1) * x) s τ ((1 / s) ^ (r - 1) * (s / τ) ^ h)
+          ((1 / s) ^ (r - 1) * (s / τ) ^ h / T) U V| ≤
+    finiteError M
+
+odd : Bool
+M h k r : ℕ
+s α : ℝ
+hM : 1000 ≤ M
+hpar : M = 2 * h + if odd = true then 1 else 0
+hk : k + (r - 1) = h
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hr : 4 ≤ r
+hrmax : r ≤ 19
+ha0 : 8 ≤ α
+ha1 : α ≤ 45
+x : ℝ := 1 / ↑M
+τ : ℝ := s * (1 + 2 * α * x)
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : 0 < s
+hM' : 1000 ≤ ↑M
+hM0 : 0 < ↑M
+hx : 0 < x
+hx1 : x ≤ 1 / 1000
+hcoeff : 1 ≤ 1 + 2 * α * x
+hcoeff0 : 0 < 1 + 2 * α * x
+hax : 2 * α * x ≤ 90 / 1000
+hst : s ≤ τ
+hτpos : 0 < τ
+htmax : τ ≤ 3 / 20
+hpLo : 2 * h ≤ M
+hpHi : M ≤ 2 * h + 1
+hh : 2 ≤ h
+hkM : k ≤ M
+hq0 : 0 ≤ ↑k / ↑M
+hq1 : ↑k / ↑M ≤ 1
+hparR : ↑M / 2 = ↑h + A119.sigma odd
+hkR : ↑k + ↑r - 1 = ↑h
+hxInv : 1 / (2 * x) = ↑M / 2
+hq : ↑k / ↑M = 1 / 2 - (A119.sigma odd + ↑r - 1) * x
+hfh : (s / τ) ^ h = Real.exp ((-1 / (2 * x) + A119.sigma odd) * Real.log (1 + 2 * α * x))
+hfk : (s / τ) ^ k = Real.exp ((-1 / (2 * x) + (A119.sigma odd + ↑r - 1)) * Real.log (1 + 2 * α * x))
+W : ℝ := s ^ k / τ ^ h
+T : ℝ := τ ^ k / τ ^ h
+U : ℝ := parityFactor odd τ * (1 / 8 / τ + 2 / 1875)
+V : ℝ := parityFactor odd τ * (s / τ - 2 / 1875) - parityFactor odd s * (s / τ) ^ h
+hT : 0 < T
+hW : W = (1 / s) ^ (r - 1) * (s / τ) ^ h
+hWT : W / T = (s / τ) ^ k
+he :
+  |fullNormalized odd M h k s τ -
+        collisionCore x (1 / 2 - (A119.sigma odd + ↑r - 1) * x) s τ ((1 / s) ^ (r - 1) * (s / τ) ^ h)
+          ((1 / s) ^ (r - 1) * (s / τ) ^ h / T) U V| ≤
+    finiteError M
+hconvert : coreTau x (↑k / ↑M) s τ W T U V / (2 * τ * T) = collisionCore x (↑k / ↑M) s τ W (W / T) U V
+⊢ |fullNormalized odd M h k s τ - reducedCore odd x s α r| ≤ finiteError M
+error: Lean exited with code 1
+Some required targets logged failures:
+- PrecategoryFormal.A118A119Finite
+error: build failed

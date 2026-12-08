@@ -1,0 +1,44 @@
+ℹ [3124/3165] Replayed PrecategoryFormal.A118LogTaylorRemainder
+info: PrecategoryFormal/A118LogTaylorRemainder.lean:39:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [3155/3165] Replayed A119
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3165] Replayed A119.Global
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3165] Replayed PrecategoryFormal.A118A119Bridge
+info: PrecategoryFormal/A118A119Bridge.lean:149:0: 'PrecategoryFormal.A118A119Bridge.source_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:150:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_atQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:151:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:152:0: 'PrecategoryFormal.A118A119Bridge.lambda_eq_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:153:0: 'PrecategoryFormal.A118A119Bridge.critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:154:0: 'PrecategoryFormal.A118A119Bridge.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:155:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:156:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [3165/3165] Building PrecategoryFormal.A118A119Finite (7.2s)
+trace: .> LEAN_PATH=<workspace>/deps/Cli/.lake/build/lib/lean:<workspace>/deps/batteries/.lake/build/lib/lean:<workspace>/deps/Qq/.lake/build/lib/lean:<workspace>/deps/aesop/.lake/build/lib/lean:<workspace>/deps/proofwidgets/.lake/build/lib/lean:<workspace>/deps/importGraph/.lake/build/lib/lean:<workspace>/deps/LeanSearchClient/.lake/build/lib/lean:<workspace>/deps/plausible/.lake/build/lib/lean:<workspace>/deps/mathlib/.lake/build/lib/lean:<workspace>/original/formal/lean/.lake/build/lib/lean <workspace>/lean-4.33.1-linux/bin/lean <workspace>/original/formal/lean/PrecategoryFormal/A118A119Finite.lean -o <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Finite.olean -i <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Finite.ilean -c <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Finite.c --setup <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Finite.setup.json --json
+warning: PrecategoryFormal/A118A119Finite.lean:132:4: Unused tactic linter: `change
+  collisionCore x (1 / 2 - (A119.sigma odd + (r : ℝ) - 1) * x) s τ ((1 / s) ^ (r - 1) * (s / τ) ^ h) ((s / τ) ^ k) U V =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+error: PrecategoryFormal/A118A119Finite.lean:195:26: Application type mismatch: The argument
+  hm
+has type
+  (1 / ↑M) ^ 2 * 1 < (1 / ↑M) ^ 2 * (3 / 2 - remainderK * (1 / ↑M))
+but is expected to have type
+  (1 / ↑M) ^ 2 < (1 / ↑M) ^ 2 * (3 / 2 - remainderK * (1 / ↑M))
+in the application
+  LT.lt.trans he hm
+error: Lean exited with code 1
+Some required targets logged failures:
+- PrecategoryFormal.A118A119Finite
+error: build failed

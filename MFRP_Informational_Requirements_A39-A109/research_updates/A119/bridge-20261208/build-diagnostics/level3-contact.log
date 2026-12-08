@@ -1,0 +1,96 @@
+ℹ [1002/1036] Replayed A119
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2233/2234] Replayed A119.Global
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [2234/2234] Building PrecategoryFormal.A118A119Contact (2.8s)
+trace: .> LEAN_PATH=<workspace>/deps/Cli/.lake/build/lib/lean:<workspace>/deps/batteries/.lake/build/lib/lean:<workspace>/deps/Qq/.lake/build/lib/lean:<workspace>/deps/aesop/.lake/build/lib/lean:<workspace>/deps/proofwidgets/.lake/build/lib/lean:<workspace>/deps/importGraph/.lake/build/lib/lean:<workspace>/deps/LeanSearchClient/.lake/build/lib/lean:<workspace>/deps/plausible/.lake/build/lib/lean:<workspace>/deps/mathlib/.lake/build/lib/lean:<workspace>/original/formal/lean/.lake/build/lib/lean <workspace>/lean-4.33.1-linux/bin/lean <workspace>/original/formal/lean/PrecategoryFormal/A118A119Contact.lean -o <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Contact.olean -i <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Contact.ilean -c <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Contact.c --setup <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Contact.setup.json --json
+error: PrecategoryFormal/A118A119Contact.lean:21:46: No goals to be solved
+error: PrecategoryFormal/A118A119Contact.lean:38:24: mod_cast has type
+  (0 : ℕ) < M
+but is expected to have type
+  (0 : ℝ) < n
+error: PrecategoryFormal/A118A119Contact.lean:43:31: unsolved goals
+odd : Bool
+M h r : ℕ
+s α : ℝ
+hM : 0 < M
+hp : M = 2 * h + if odd = true then 1 else 0
+hs : 0 < s
+hL : 0 < A119.widthLog s
+ha : 0 < α
+hl : A119.leftEdge odd r s * (1 + 2 * α / ↑M) ≤ α
+hu : α ≤ A119.rightEdge odd r s
+n : ℝ := ↑M
+L : ℝ := A119.widthLog s
+y : ℝ := 1 + 2 * α / n
+hn : 0 < n
+hy1 : 1 < y
+hy : 0 < y
+hL0 : 0 < L
+hlog : Real.log s = -L
+⊢ n + 2 * α - n = 2 * α
+error: PrecategoryFormal/A118A119Contact.lean:67:4: linarith failed to find a contradiction
+case left
+odd : Bool
+M h r : ℕ
+s α : ℝ
+hM : 0 < M
+hp : M = 2 * h + if odd = true then 1 else 0
+hs : 0 < s
+hL : 0 < A119.widthLog s
+ha : 0 < α
+hl : A119.leftEdge odd r s * (1 + 2 * α / ↑M) ≤ α
+hu : α ≤ A119.rightEdge odd r s
+n : ℝ := ↑M
+L : ℝ := A119.widthLog s
+y : ℝ := 1 + 2 * α / n
+hn : 0 < n
+hy1 : 1 < y
+hy : 0 < y
+hL0 : 0 < L
+hlog : Real.log s = -L
+hpow : n / 2 * (y - 1) = α
+hc : n / 2 * Real.log y < α
+hd : A119.leftEdge odd r s ≤ n / 2 * Real.log y
+hpR : n / 2 = ↑h + A119.sigma odd
+hrw : n * Real.log (s * y) / (2 * Real.log s) = n / 2 - n / 2 * Real.log y / L
+he : n / 2 * Real.log y / L < ↑r + 1 + A119.sigma odd
+a✝ : ↑h + A119.sigma odd - (↑h + A119.sigma odd) * Real.log y / L ≤ ↑h - ↑r - 1
+⊢ False
+failed
+error: PrecategoryFormal/A118A119Contact.lean:70:4: linarith failed to find a contradiction
+case right
+odd : Bool
+M h r : ℕ
+s α : ℝ
+hM : 0 < M
+hp : M = 2 * h + if odd = true then 1 else 0
+hs : 0 < s
+hL : 0 < A119.widthLog s
+ha : 0 < α
+hl : A119.leftEdge odd r s * (1 + 2 * α / ↑M) ≤ α
+hu : α ≤ A119.rightEdge odd r s
+n : ℝ := ↑M
+L : ℝ := A119.widthLog s
+y : ℝ := 1 + 2 * α / n
+hn : 0 < n
+hy1 : 1 < y
+hy : 0 < y
+hL0 : 0 < L
+hlog : Real.log s = -L
+hpow : n / 2 * (y - 1) = α
+hc : n / 2 * Real.log y < α
+hd : A119.leftEdge odd r s ≤ n / 2 * Real.log y
+hpR : n / 2 = ↑h + A119.sigma odd
+hrw : n * Real.log (s * y) / (2 * Real.log s) = n / 2 - n / 2 * Real.log y / L
+he : ↑r + A119.sigma odd ≤ n / 2 * Real.log y / L
+a✝ : ↑h - ↑r < ↑h + A119.sigma odd - (↑h + A119.sigma odd) * Real.log y / L
+⊢ False
+failed
+error: Lean exited with code 1
+Some required targets logged failures:
+- PrecategoryFormal.A118A119Contact
+error: build failed

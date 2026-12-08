@@ -1,0 +1,76 @@
+ℹ [3146/3159] Replayed PrecategoryFormal.A118LogTaylorRemainder
+info: PrecategoryFormal/A118LogTaylorRemainder.lean:39:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [3156/3159] Built A119 (2.4s)
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3157/3159] Built A119.Global (4.3s)
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3158/3159] Built PrecategoryFormal.A118RationalJetCertificate (19s)
+✖ [3159/3159] Building PrecategoryFormal.A118A119Bridge (3.2s)
+trace: .> LEAN_PATH=<workspace>/deps/Cli/.lake/build/lib/lean:<workspace>/deps/batteries/.lake/build/lib/lean:<workspace>/deps/Qq/.lake/build/lib/lean:<workspace>/deps/aesop/.lake/build/lib/lean:<workspace>/deps/proofwidgets/.lake/build/lib/lean:<workspace>/deps/importGraph/.lake/build/lib/lean:<workspace>/deps/LeanSearchClient/.lake/build/lib/lean:<workspace>/deps/plausible/.lake/build/lib/lean:<workspace>/deps/mathlib/.lake/build/lib/lean:<workspace>/original/formal/lean/.lake/build/lib/lean <workspace>/lean-4.33.1-linux/bin/lean <workspace>/original/formal/lean/PrecategoryFormal/A118A119Bridge.lean -o <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Bridge.olean -i <workspace>/original/formal/lean/.lake/build/lib/lean/PrecategoryFormal/A118A119Bridge.ilean -c <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Bridge.c --setup <workspace>/original/formal/lean/.lake/build/ir/PrecategoryFormal/A118A119Bridge.setup.json --json
+error: PrecategoryFormal/A118A119Bridge.lean:108:62: unsolved goals
+case h
+odd : Bool
+x s α : ℝ
+r : ℕ
+hx : 0 < x
+hxmax : x ≤ 1 / 1000
+hr : 4 ≤ r
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hl : A119.leftEdge odd r s ≤ α
+hu : α ≤ A119.rightEdge odd r s
+hc : A119.phase odd r s α = 0
+hw : (r ≤ if odd = true then 19 else 12) ∧ 8 ≤ α ∧ α ≤ 861 / 20
+hr19 : r ≤ 19
+hα45 : α ≤ 45
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : s ≠ 0
+⊢ ?m.217
+
+odd : Bool
+x s α : ℝ
+r : ℕ
+hx : 0 < x
+hxmax : x ≤ 1 / 1000
+hr : 4 ≤ r
+hs0 : A119.sLo ≤ s
+hs1 : s ≤ A119.sHi
+hl : A119.leftEdge odd r s ≤ α
+hu : α ≤ A119.rightEdge odd r s
+hc : A119.phase odd r s α = 0
+hw : (r ≤ if odd = true then 19 else 12) ∧ 8 ≤ α ∧ α ≤ 861 / 20
+hr19 : r ≤ 19
+hα45 : α ≤ 45
+hs0' : 129 / 1000 ≤ s
+hs1' : s ≤ 133 / 1000
+hs : s ≠ 0
+h : ?m.217
+⊢ x ^ 2 * (3 / 2 - remainderK * x) < reducedCore odd x s α r
+error: PrecategoryFormal/A118A119Bridge.lean:117:8: unexpected token 'λ'; expected command
+info: PrecategoryFormal/A118A119Bridge.lean:149:0: 'PrecategoryFormal.A118A119Bridge.source_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:150:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_atQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:151:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:152:0: 'PrecategoryFormal.A118A119Bridge.lambda_eq_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:153:0: 'PrecategoryFormal.A118A119Bridge.critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:154:0: 'PrecategoryFormal.A118A119Bridge.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:155:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_lower_bound' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:156:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_positive' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- PrecategoryFormal.A118A119Bridge
+error: build failed
