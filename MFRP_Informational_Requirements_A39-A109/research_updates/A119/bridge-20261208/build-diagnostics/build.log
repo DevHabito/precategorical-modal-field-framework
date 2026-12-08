@@ -1,0 +1,30 @@
+✖ [3113/3159] Building A119.Core (5.2s)
+trace: .> LEAN_PATH=<workspace>/deps/Cli/.lake/build/lib/lean:<workspace>/deps/batteries/.lake/build/lib/lean:<workspace>/deps/Qq/.lake/build/lib/lean:<workspace>/deps/aesop/.lake/build/lib/lean:<workspace>/deps/proofwidgets/.lake/build/lib/lean:<workspace>/deps/importGraph/.lake/build/lib/lean:<workspace>/deps/LeanSearchClient/.lake/build/lib/lean:<workspace>/deps/plausible/.lake/build/lib/lean:<workspace>/deps/mathlib/.lake/build/lib/lean:<workspace>/original/formal/lean/.lake/build/lib/lean <workspace>/lean-4.33.1-linux/bin/lean <workspace>/original/formal/lean/A119/Core.lean -o <workspace>/original/formal/lean/.lake/build/lib/lean/A119/Core.olean -i <workspace>/original/formal/lean/.lake/build/lib/lean/A119/Core.ilean -c <workspace>/original/formal/lean/.lake/build/ir/A119/Core.c --setup <workspace>/original/formal/lean/.lake/build/ir/A119/Core.setup.json --json
+error: A119/Core.lean:119:4: No goals to be solved
+error: Lean exited with code 1
+✔ [3142/3159] Built PrecategoryFormal.A119CompactCertificate (5.9s)
+ℹ [3143/3159] Built PrecategoryFormal.A118LogTaylorRemainder (6.0s)
+info: PrecategoryFormal/A118LogTaylorRemainder.lean:39:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [3144/3159] Built PrecategoryFormal.A115CollisionCoreFactor (6.2s)
+✔ [3145/3159] Built PrecategoryFormal.A118CollisionExponentBridge (2.5s)
+✔ [3146/3159] Built PrecategoryFormal.A119IntervalArithmetic (3.2s)
+✔ [3147/3159] Built PrecategoryFormal.A119IntervalEvaluator (2.7s)
+✔ [3148/3159] Built PrecategoryFormal.A119CriticalExpression (2.7s)
+✔ [3149/3159] Built PrecategoryFormal.A119CertifiedExpression (2.6s)
+✔ [3150/3159] Built PrecategoryFormal.A119BoxReplay (3.0s)
+✔ [3151/3159] Built PrecategoryFormal.A118NegativeExponentTaylor (11s)
+✔ [3152/3159] Built PrecategoryFormal.A119RealIntervalCore (8.6s)
+✔ [3153/3159] Built PrecategoryFormal.A119RealIntervalEvaluator (9.3s)
+✔ [3154/3159] Built PrecategoryFormal.A118CollisionBracketWeights (18s)
+✔ [3155/3159] Built PrecategoryFormal.A119RealCritical (21s)
+✔ [3156/3159] Built PrecategoryFormal.A119CriticalSubstitutionIdentity (20s)
+✔ [3157/3159] Built PrecategoryFormal.A118SourceFirstJet (4.0s)
+✔ [3158/3159] Built PrecategoryFormal.A118RationalJetCertificate (17s)
+Some required targets logged failures:
+- A119.Core
+error: build failed

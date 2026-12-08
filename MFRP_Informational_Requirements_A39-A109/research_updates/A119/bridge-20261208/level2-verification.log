@@ -1,0 +1,36 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ℹ [3124/3159] Replayed PrecategoryFormal.A118LogTaylorRemainder
+info: PrecategoryFormal/A118LogTaylorRemainder.lean:39:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [3155/3159] Replayed A119
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3159] Replayed A119.Global
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3159] Built PrecategoryFormal.A118A119Bridge (4.1s)
+info: PrecategoryFormal/A118A119Bridge.lean:149:0: 'PrecategoryFormal.A118A119Bridge.source_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:150:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_atQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:151:0: 'PrecategoryFormal.A118A119Bridge.xi_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:152:0: 'PrecategoryFormal.A118A119Bridge.lambda_eq_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:153:0: 'PrecategoryFormal.A118A119Bridge.critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:154:0: 'PrecategoryFormal.A118A119Bridge.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:155:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PrecategoryFormal/A118A119Bridge.lean:156:0: 'PrecategoryFormal.A118A119Bridge.critical_reduced_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3159 jobs).
+PASS: Lean kernel replay of A118A119Bridge.
+PASS: corners, cutoff controls and exact mutation witness.
+Mutated.lean:22:41: error: unsolved goals
+s : ℝ
+r : ℕ
+hs : s ≠ 0
+hr : 4 ≤ r
+⊢ 1 = s
+PASS: the Lean kernel did not accept the proof after removing the factor s.

@@ -1,0 +1,9 @@
+ℹ [1002/1224] Replayed A119
+info: A119.lean:210:0: 'A119.finite_rectangles_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:212:0: 'A119.finite_cells_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119.lean:214:0: 'A119.finite_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2233/2234] Replayed A119.Global
+info: A119/Global.lean:192:0: 'A119.deep_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A119/Global.lean:193:0: 'A119.all_critical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2234/2234] Built PrecategoryFormal.A118A119Contact (2.5s)
+Build completed successfully (2234 jobs).

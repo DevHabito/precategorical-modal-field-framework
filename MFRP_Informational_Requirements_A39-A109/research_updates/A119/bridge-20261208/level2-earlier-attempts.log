@@ -1,0 +1,26 @@
+Compatibility diagnostics recorded before the successful build.
+The first shell check began while the release archive was still extracting; after extraction, lean --version worked.
+
+build
+error: A119/Core.lean:119:4: No goals to be solved
+error: Lean exited with code 1
+error: build failed
+
+build2
+error: A119/Cutoff.lean:45:4: Type mismatch
+error: A119/Cutoff.lean:56:39: Type mismatch
+error: Lean exited with code 1
+error: A119.lean:173:18: No goals to be solved
+error: Lean exited with code 1
+error: build failed
+
+build3
+error: A119.lean:173:18: No goals to be solved
+error: Lean exited with code 1
+error: build failed
+
+build4
+error: PrecategoryFormal/A118A119Bridge.lean:108:62: unsolved goals
+error: PrecategoryFormal/A118A119Bridge.lean:117:8: unexpected token 'λ'; expected command
+error: Lean exited with code 1
+error: build failed
