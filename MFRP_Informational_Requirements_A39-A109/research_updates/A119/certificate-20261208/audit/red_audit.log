@@ -1,0 +1,15 @@
+PASS: original-source extraction; 25 independent Laurent residuals and denominators
+PASS: exact logarithm/square-root enclosures and analytic cutoff inequalities
+PASS: 16 invalid-data variants rejected; 4 algebra sanity checks
+min_Bernstein_P: 1.79153101071 at odd r=4; positives=25/25
+min_Bernstein_Q: 1.01540495579 at even r=4; positives=25/25
+min_Bernstein_P_minus_3over2_Q: 0.0658461491361 at odd r=4; positives=25/25
+PASS: original-source extraction; 25 independent Laurent residuals and denominators
+PASS: exact logarithm/square-root enclosures and analytic cutoff inequalities
+PASS: 16 invalid-data variants rejected; 4 algebra sanity checks
+min_Bernstein_P: 1.79153101071 at odd r=4; positives=25/25
+min_Bernstein_Q: 1.01540495579 at even r=4; positives=25/25
+min_Bernstein_P_minus_3over2_Q: 0.0658461491361 at odd r=4; positives=25/25
+CONFIRMED: the original runner falsely passes an invalid witness under python -O.
+even r= 4 | deg R=[0, 0] | residual <= 1.000009316597
+PASS: original checker and original cross-check passed; baseline output matches byte for byte

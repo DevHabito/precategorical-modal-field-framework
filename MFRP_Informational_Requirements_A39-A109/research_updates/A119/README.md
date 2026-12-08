@@ -37,3 +37,7 @@ Files:
 - `MANIFEST_A119_GIT_BLOBS_20260915.txt`
 
 No target-deformed A114 theorem and no physical or ontological interpretation are claimed.
+
+## December 2026 follow-up
+
+The [reproduction package](certificate-20261208/RESULTS.md) records the exact Chebyshev audit and the Lean 4 proof using Bernstein coefficients. The new proof includes the analytic cutoffs and gives the strict bound `Xi > 3/2` on every critical cell of the frozen reduced model. The original interval result above is retained for comparison.
